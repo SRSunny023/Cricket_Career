@@ -118,16 +118,52 @@ void play(PLAYER &p, SEASON &s){
         event.clear();
         
         clearScreen();
+
+        while(true){
+
+            clearScreen();
+            
+            monthEventCheck(s,event);
+
+            cout << "\n\n3. View Profile\n4. View Stats\n5. View Selection\n6. Back\n7. Exit" << endl;
         
-        printPlayerInfo(p);
+            int choice = getIntInput("Enter Your Choice: ");
         
-        monthEventCheck(s,event);
+            if(choice == -1 || choice == 6) return;
+
+            else if(choice == 7)            exitWindow();
+
+            else if(choice == 1){
+                
+                eventCheckTrigger(event[0],p);
+                
+                break;
+            
+            }
         
-        int choice = getIntInput("Enter Your Choice: ");
-        
-        if(choice==1)   eventCheck(event[0],p);
-        
-        else            eventCheck(event[1],p);
+            else if(choice == 2){
+                
+                eventCheckTrigger(event[1],p);
+
+                break;
+
+            }
+
+            else if(choice == 3)            printPlayerProfile(p);
+
+            else if(choice == 4)            printPlayerStats(p);
+
+            else if(choice == 5)            printPlayerSelection(p);
+
+            else{
+
+                cout << "Invalid Input! Choose Between (1 - 7)!" << endl;
+
+                pressToContinue();
+
+            }
+
+        }
         
         monthProgress(s,p);
         
