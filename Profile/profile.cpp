@@ -15,6 +15,28 @@ void printPlayerProfile(PLAYER &p){
 
     cout << "Country: " << p.nationality << endl;
 
+    cout << "Stage: " << p.stage << endl;
+
+    if(p.reputation < 1)            cout << "Reputation: Unknown Player" << endl;
+
+    else if(p.reputation < 20)      cout << "Reputation: Rookie" << endl;
+
+    else if(p.reputation < 50)      cout << "Reputation: Developing Talent" << endl;
+
+    else if(p.reputation < 80)      cout << "Reputation: Established Player" << endl;
+
+    else if(p.reputation <= 100)    cout << "Reputation: Cricket Star" << endl;
+
+    if(p.fans < 1)                  cout << "Fanbase: No Fans" << endl;
+
+    else if(p.fans < 20)            cout << "Fanbase: Small Local Fanbase" << endl;
+
+    else if(p.fans < 50)            cout << "Fanbase: Growing Fanbase" << endl;
+
+    else if(p.fans < 80)            cout << "Fanbase: Large Fanbase" << endl;
+
+    else if(p.fans < 100)           cout << "Fanbase: Massive Global Fanbase" << endl;
+
     pressToContinue();
 
 }
@@ -32,6 +54,16 @@ void printPlayerStats(PLAYER &p){
     cout << "Average: " << p.average << endl;
 
     cout << "Centuries: " << p.totalCentury << endl;
+
+    if(p.form < 1)                  cout << "Form: Poor Form" << endl;
+
+    else if(p.form < 20)            cout << "Form: Inconsistent Player" << endl;
+
+    else if(p.form < 50)            cout << "Form: Average" << endl;
+
+    else if(p.form < 80)            cout << "Form: Good Form" << endl;
+
+    else if(p.form < 100)           cout << "Form: Prime Time" << endl;
 
     pressToContinue();
 

@@ -10,15 +10,24 @@ void playerInput(PLAYER &p){
     
     cout << "Enter Your Name: ";
     getline(cin,p.name);
+
     cout << "Enter Your Nationality: ";
     getline(cin,p.nationality);
+
     p.stage = "Club Level";
+
     p.bat = 40;
+
     p.age = 16;
-    p.totalRun = p.totalMatches = p.totalCentury = 0;
+
+    p.totalRun = p.totalMatches = p.totalCentury = p.form = p.reputation = p.fans = 0;
+
     p.average = 0.0;
+
     p.inIPL = p.inBPL = p.inPSL = p.inBBL = p.inCPL = p.inDomestic = p.inSeries = p.inAsiaCup = false;
+
     p.inCT = p.inODIWC = p.inT20WC = p.inILT20 = p.inLPL = p.inGSL = false;
+    
     p.inU19WC = p.inU19AC = false;
 
     cout << "Player Created Successfully!" << endl;

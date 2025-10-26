@@ -8,7 +8,7 @@ using namespace std;
 
 
 
-void match(int &runs, int &centuries, int &won, int &lost, int &tied){
+void match(int &runs, int &centuries, int &won, int &lost, int &tied, PLAYER &p){
 
     int userScore,aiScore;
 
@@ -18,21 +18,57 @@ void match(int &runs, int &centuries, int &won, int &lost, int &tied){
 
     cout << "User Score: " << userScore << endl << "AI Score: " << aiScore << endl;
 
-    if(userScore>=100)  centuries++;
+    if(userScore>=100){
+
+        centuries++;
+
+        p.form += 10;
+
+        p.fans += 8;
+
+        p.reputation += 7;
+
+    }
     
     runs+=userScore;
 
+    if(userScore >= 50 && userScore < 100){
+
+        p.form += 6;
+
+        p.fans += 4;
+
+        p.reputation += 3;
+
+    }
+
+    else if(userScore >= 0 && userScore < 50){
+
+        p.form -= 5;
+
+        p.fans -= 4;
+
+        p.reputation -= 2;
+
+    }
+ 
     if(userScore>aiScore){
         cout << "You Won The Match" << endl;
         won++;
+        p.reputation += 3;
+        p.fans += 2;
     }
     else if(aiScore>userScore){
         cout << "AI Won The Match" << endl;
         lost++;
+        p.reputation -= 3;
+        p.fans -= 2;
     }
     else{
         cout << "Match Is Drawn!" << endl;
         tied++;
+        p.reputation += 2;
+        p.fans += 1;
     }
 }
 
@@ -59,7 +95,7 @@ void playMatch(PLAYER &p, int totalMatches, string tournamentType){
 
         pressToContinue();
 
-        match(runs,centuries,won,lost,tied);
+        match(runs,centuries,won,lost,tied,p);
 
         pressToContinue();
 

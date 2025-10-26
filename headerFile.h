@@ -12,10 +12,10 @@ using namespace std;
 struct PLAYER{
 
     string name, nationality, stage;
-    int age,bat,totalRun,totalMatches,totalCentury;
+    int age,bat,totalRun,totalMatches,totalCentury,reputation,form,fans;
     float average;
-    bool inIPL,inBPL,inPSL,inBBL,inCPL,inDomestic,inSeries,inAsiaCup,inCT,inODIWC,inT20WC;
-    bool inILT20,inLPL,inGSL,inU19WC,inU19AC;
+    bool inIPL,inBPL,inPSL,inBBL,inCPL,inILT20,inLPL,inGSL,inDomestic;
+    bool inSeries,inAsiaCup,inCT,inODIWC,inT20WC,inU19WC,inU19AC;
 
 };
 
@@ -52,7 +52,7 @@ void seasonInput(SEASON &s);
 /********************************ENGINE FOLDER HEADER*******************************/
 
 // match.cpp header
-void match(int &runs, int &centuries, int &won, int &lost, int &tied);
+void match(int &runs, int &centuries, int &won, int &lost, int &tied, PLAYER &p);
 void playMatch(PLAYER &p, int totalMatches, string tournamentType);
 
 
