@@ -19,6 +19,7 @@ void playerInput(PLAYER &p){
     p.average = 0.0;
     p.inIPL = p.inBPL = p.inPSL = p.inBBL = p.inCPL = p.inDomestic = p.inSeries = p.inAsiaCup = false;
     p.inCT = p.inODIWC = p.inT20WC = p.inILT20 = p.inLPL = p.inGSL = false;
+    p.inU19WC = p.inU19AC = false;
 
     cout << "Player Created Successfully!" << endl;
 
@@ -57,9 +58,9 @@ void printPlayerInfo(PLAYER &p){
     if(p.inPSL == true)     cout << "PSL Status: Contacted" << endl;
     if(p.inBBL == true)     cout << "BBL Status: Contacted" << endl;
     if(p.inCPL == true)     cout << "CPL Status: Contacted" << endl;
-    if(p.inILT20 == true)   cout << "ILT20 Status: Free Agent" << endl;
-    if(p.inLPL == true)     cout << "LPL Status: Free Agent" << endl;
-    if(p.inGSL == true)     cout << "GSL Status: Free Agent" << endl;
+    if(p.inILT20 == true)   cout << "ILT20 Status: Contacted" << endl;
+    if(p.inLPL == true)     cout << "LPL Status: Contacted" << endl;
+    if(p.inGSL == true)     cout << "GSL Status: Contacted" << endl;
     cout << "--------------------------------------------------------------" << endl;
 
 }

@@ -12,7 +12,7 @@ struct PLAYER{
     int age,bat,totalRun,totalMatches,totalCentury;
     float average;
     bool inIPL,inBPL,inPSL,inBBL,inCPL,inDomestic,inSeries,inAsiaCup,inCT,inODIWC,inT20WC;
-    bool inILT20,inLPL,inGSL;
+    bool inILT20,inLPL,inGSL,inU19WC,inU19AC;
 
 };
 
@@ -45,6 +45,7 @@ int getIntInput(string prompt);
 void monthProgress(SEASON &s, PLAYER &p);
 void draftCheck(string event, PLAYER &p);
 void internationalSelectionCheck(string event, PLAYER &p);
+void u19SelectionCheck(string event, PLAYER &p);
 void domesticSelection(PLAYER &p);
 void eventCheck(string event, PLAYER &p);
 void monthEventCheck(SEASON &s, vector<string> &vec);
